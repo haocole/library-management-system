@@ -39,3 +39,13 @@ CREATE TABLE book_copies (
   FOREIGN KEY (book_id) REFERENCES books(book_id)
 );
 
+CREATE TABLE loans (
+  loan_id     INT AUTO_INCREMENT PRIMARY KEY,
+  user_id     INT NOT NULL,
+  copy_id     INT NOT NULL,
+  borrow_date DATE NOT NULL,
+  due_date    DATE NOT NULL,
+  return_date DATE NULL,
+  FOREIGN KEY (user_id) REFERENCES users(user_id),
+  FOREIGN KEY (copy_id) REFERENCES book_copies(copy_id)
+);
