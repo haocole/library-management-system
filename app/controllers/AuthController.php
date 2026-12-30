@@ -15,7 +15,7 @@ class AuthController
 
     public function showLoginForm(?string $error = null, string $username = ''): void
     {
-        require __DIR__ . '/../../Views/auth/login.php';
+        require __DIR__ . '/../views/auth/login.php';
     }
 
     public function login(): void
