@@ -1,11 +1,11 @@
 <?php
-require_once __DIR__ . "/../Models/Book.php";
+require_once __DIR__ . "/../models/BookModel.php";
 
 class BookController {
     private $model;
 
     public function __construct($conn) {
-        $this->model = new Book($conn);
+        $this->model = new BookModel($conn);
     }
 
     public function create() {
@@ -34,5 +34,5 @@ class BookController {
         }
 
         $categories = $this->model->getCategories();
-        require __DIR__ . "/../View/Book_Create.php";    }
+        require __DIR__ . "/../views/books/create.php";    }
 }

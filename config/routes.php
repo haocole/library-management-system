@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . "/../app/Controllers/BookController.php";
+require_once __DIR__ . "/../app/controllers/BookController.php";
 
 $action = isset($_GET["action"]) ? $_GET["action"] : "";
 
