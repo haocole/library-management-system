@@ -8,6 +8,11 @@ class BookController {
         $this->model = new BookModel($conn);
     }
 
+    public function index() {
+        $books = $this->model->getAll();
+        require __DIR__ . "/../views/books/index.php";
+    }
+
     public function create() {
         $message = isset($_GET["success"]) ? "Thêm sách thành công" : "";
 
@@ -34,5 +39,6 @@ class BookController {
         }
 
         $categories = $this->model->getCategories();
-        require __DIR__ . "/../views/books/create.php";    }
+        require __DIR__ . "/../views/books/create.php";
+    }
 }
