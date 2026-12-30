@@ -7,6 +7,9 @@ $action = isset($_GET["action"]) ? $_GET["action"] : "";
 if ($action == "book-create") {
     $controller = new BookController($conn);
     $controller->create();
+} elseif ($action == "book-list") {
+    $controller = new BookController($conn);
+    $controller->index();
 } elseif ($action == "login") {
     $controller = new AuthController($conn);
     if ($_SERVER["REQUEST_METHOD"] == "POST") {
