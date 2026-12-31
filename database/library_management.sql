@@ -49,3 +49,6 @@ CREATE TABLE loans (
   FOREIGN KEY (user_id) REFERENCES users(user_id),
   FOREIGN KEY (copy_id) REFERENCES book_copies(copy_id)
 );
+INSERT INTO users (role, full_name, email, password) VALUES
+  ('ADMIN', 'Quan tri vien', 'admin@library.local', '$2y$10$MyOXnVi0ass3nQWBixsF7u1lNjLYKddZoqeKN1SbUzkL2MM.nx4ey'),
+  ('STAFF', 'Nhan vien',     'staff@library.local', '$2y$10$MyOXnVi0ass3nQWBixsF7u1lNjLYKddZoqeKN1SbUzkL2MM.nx4ey');

@@ -1,0 +1,252 @@
+/* ===== Chung ===== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    color: #1c2420;
+    background: #f7faf7;
+}
+
+h1,
+h2,
+.logo strong {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+
+/* ===== Bố cục 2 cột ===== */
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.content {
+    flex: 1;
+}
+
+
+/* ===== Menu bên trái ===== */
+
+.sidebar {
+    width: 230px;
+    padding: 18px 14px;
+    background: #fff;
+    border-right: 1px solid #dfe5e0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.logo-icon {
+    padding: 6px 11px;
+    border-radius: 8px;
+    color: #fff;
+    background: #04362a;
+    font-size: 18px;
+}
+
+.logo small {
+    display: block;
+    font-size: 12px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 11px 12px;
+    margin-bottom: 4px;
+    border-radius: 8px;
+    color: #1c2420;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+    background: #e3eee4;
+}
+
+
+/* ===== Thanh trên ===== */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 28px;
+    background: #fff;
+    border-bottom: 1px solid #dfe5e0;
+}
+
+.topbar h1 {
+    font-size: 21px;
+}
+
+.topbar span {
+    color: #5c6660;
+}
+
+
+/* ===== Khung form ===== */
+
+.card {
+    margin: 28px;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #d5ddd7;
+    border-radius: 12px;
+}
+
+.card h2 {
+    font-size: 17px;
+}
+
+.note {
+    margin-top: 6px;
+    padding-bottom: 18px;
+    color: #5c6660;
+    border-bottom: 1px solid #e4e9e5;
+}
+
+.message {
+    margin-top: 16px;
+    padding: 10px 14px;
+    background: #e3eee4;
+    border-radius: 8px;
+}
+
+
+/* ===== Lưới 2 cột ===== */
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 12px;
+    margin-top: 18px;
+}
+
+.full {
+    grid-column: 1 / 3;
+}
+
+label {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+input,
+select {
+    display: block;
+    width: 100%;
+    height: 38px;
+    margin-top: 6px;
+    padding: 0 12px;
+    font: 400 14px "Segoe UI", Arial, sans-serif;
+    background: #fff;
+    border: 1px solid #c9d1cb;
+    border-radius: 7px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #04362a;
+}
+
+input[readonly],
+input:disabled,
+select:disabled {
+    background: #eaf2ea;
+    color: #5c6660;
+}
+
+
+/* ===== Nút bấm ===== */
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid #e4e9e5;
+}
+
+.btn {
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1c2420;
+    background: #fff;
+    border: 1px solid #c9d1cb;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-save {
+    color: #fff;
+    background: #04362a;
+    border-color: #04362a;
+}
+
+
+/* ===== Màn hình nhỏ ===== */
+
+@media (max-width: 700px) {
+    .layout {
+        display: block;
+    }
+    .sidebar {
+        width: 100%;
+    }
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .full {
+        grid-column: auto;
+    }
+}
+
+
+/* ===== Menu sổ xuống ===== */
+
+summary {
+    padding: 11px 12px;
+    margin-bottom: 4px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sidebar a.sub {
+    padding-left: 34px;
+    font-weight: 400;
+}
+
+
+/* ===== Bảng danh sách ===== */
+
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #e4e9e5;
+}
