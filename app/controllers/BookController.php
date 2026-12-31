@@ -10,7 +10,7 @@ class BookController {
 
     public function index() {
         $books = $this->model->getAll();
-        require __DIR__ . "/../views/books/index.php";
+        require __DIR__ . "/../views/books/book-list.php";
     }
 
     public function create() {

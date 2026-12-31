@@ -12,7 +12,7 @@ if ($action == "book-create") {
     $controller->index();
 } elseif ($action == "login") {
     $controller = new AuthController($conn);
-    if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    if ($_SERVER["REQUEST_METHOD"] == "POST") {       
         $controller->login();
     } else {
         $controller->showLoginForm();
